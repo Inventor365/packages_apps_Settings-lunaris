@@ -233,6 +233,7 @@ import org.derpfest.settings.display.refreshrate.ScreenRefreshRateFragment;
 
 import org.lunaris.settings.LunarisSettings;
 import org.lunaris.settings.fragments.themes.SmartPixels;
+import org.lunaris.settings.fragments.miscellaneous.QuickSwitch;
 
 public class SettingsGateway {
 
@@ -451,6 +452,7 @@ public class SettingsGateway {
             LunarisSettings.class.getName(),
             RunningServices.class.getName(),
             SmartPixels.class.getName(),
+            QuickSwitch.class.getName(),
             PrivateDnsSettings.class.getName(),
             SleepMode.class.getName(),
             ScreenRefreshRateFragment.class.getName(),
@@ -505,6 +507,7 @@ public class SettingsGateway {
             Settings.LunarisSettingsActivity.class.getName(),
             Settings.DevRunningServicesActivity.class.getName(),
             Settings.SmartPixelsActivity.class.getName(),
+            Settings.QuickSwitchActivity.class.getName(),
             Settings.PrivateDnsSettingsActivity.class.getName(),
             Settings.SleepModeActivity.class.getName(),
             Settings.ScreenRefreshRateActivity.class.getName(),
