@@ -422,6 +422,13 @@
     <string name="power_insight_none">None</string>
     <string name="power_insight_percent_value"><xliff:g id="percent" example="80">%1$d</xliff:g>%%</string>
     <string name="power_insight_placeholder_dash">—</string>
+    <string name="power_insight_scrub_time">At <xliff:g id="time" example="14:32:08">%1$s</xliff:g></string>
+    <string name="power_insight_inspecting">inspecting</string>
+    <string name="power_insight_chart_scrub_hint">drag to inspect</string>
+    <string name="power_insight_plug_ac">AC</string>
+    <string name="power_insight_plug_usb">USB</string>
+    <string name="power_insight_plug_wireless">Wireless</string>
+    <string name="power_insight_refresh">Refresh</string>
 
     <!-- Reading Mode per-app settings -->
     <string name="reading_mode_apps_settings_title">Reading mode</string>
