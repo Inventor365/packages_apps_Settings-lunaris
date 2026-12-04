@@ -376,7 +376,7 @@
     <string name="power_insight_capacity_health">Capacity health</string>
     <string name="power_insight_cycle_count">Cycle count</string>
     <string name="power_insight_cycle_health">Cycle health</string>
-    <string name="power_insight_health_weighting_note">Weighted as 70%% capacity + 30%% cycles.</string>
+    <string name="power_insight_health_weighting_note" formatted="false">Weighted as 70% capacity + 30% cycles.</string>
     <string name="power_insight_overall">Overall</string>
     <string name="power_insight_health_a11y">Overall battery health <xliff:g id="percent" example="87">%1$d</xliff:g> percent</string>
     <string name="power_insight_group_general">General</string>
@@ -405,13 +405,13 @@
     <string name="power_insight_alarm_vibrate">Vibrate</string>
     <string name="power_insight_alarm_vibrate_summary">Vibrate as well as playing the alarm sound</string>
     <string name="power_insight_full_charge_alarm">Full charge alarm</string>
-    <string name="power_insight_full_charge_alarm_summary">Alert when the battery reaches 100%%</string>
+    <string name="power_insight_full_charge_alarm_summary" formatted="false">Alert when the battery reaches 100%</string>
     <string name="power_insight_manual_reset">Reset statistics</string>
     <string name="power_insight_manual_reset_summary">Clear all usage, attribution, and history data</string>
     <string name="power_insight_alarm_freq_once">Only once</string>
-    <string name="power_insight_alarm_freq_1">Every 1%% change</string>
-    <string name="power_insight_alarm_freq_5">Every 5%% change</string>
-    <string name="power_insight_alarm_freq_10">Every 10%% change</string>
+    <string name="power_insight_alarm_freq_1" formatted="false">Every 1% change</string>
+    <string name="power_insight_alarm_freq_5" formatted="false">Every 5% change</string>
+    <string name="power_insight_alarm_freq_10" formatted="false">Every 10% change</string>
     <string name="power_insight_alarm_freq_5min">Every 5 minutes</string>
     <string name="power_insight_threshold_low">Low <xliff:g id="percent" example="20">%1$d</xliff:g>%%</string>
     <string name="power_insight_threshold_high">High <xliff:g id="percent" example="80">%1$d</xliff:g>%%</string>
