@@ -15,94 +15,173 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Private DNS -->
+    <string name="private_dns_mode_cloudflare" translatable="false">Cloudflare DNS</string>
+    <!-- Alternative: 1dot1dot1dot1.cloudflare-dns.com -->
+    <string name="private_dns_hostname_cloudflare" translatable="false">one.one.one.one</string>
+
+    <!-- Advanced keyboard settings -->
     <string name="keyboard_extras_title">Дополнительно</string>
     <string name="advanced_keyboard_settings_title">Расширенные настройки</string>
-    <string name="adb_enable_root">Отладка суперпользователем</string>
-    <string name="adb_enable_summary_root">Разрешить запуск отладки Android с правами суперпользователя</string>
-    <string name="backup_transport_setting_label">Сменить поставщика резервного копирования</string>
+
+    <!-- Android debugging as root -->
+    <string name="adb_enable_root">Отладка от root</string>
+    <string name="adb_enable_summary_root">Разрешить выполнение отладки Android с правами root</string>
+
+    <!-- Backup Transport selection settings menu and activity title -->
+    <string name="backup_transport_setting_label">Изменить поставщика резервного копирования</string>
     <string name="backup_transport_title">Выберите поставщика резервного копирования</string>
-    <string name="berry_black_theme_title">Натурально черный</string>
-    <string name="berry_black_theme_summary">Натурально черный фон для темной темы</string>
-    <string name="lineagelicense_title">Политика конфиденциальности LineageOS</string>
+
+    <!-- Black theme for dark mode -->
+    <string name="berry_black_theme_title">Чистый черный</string>
+    <string name="berry_black_theme_summary">Чистый черный фон для темной темы</string>
+
+    <!-- Device Info screen. LineageOS legal. -->
+    <string name="lineagelicense_title">Правовая информация LineageOS</string>
+
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Countdown for user taps to enable development settings -->
     <string name="show_dev_countdown_cm">{count, plural,
-      =1      {Вы в # шаге от включения настроек разработчика.}
-      other   {Вы в # шагах от включения настроек разработчика.}
+      =1      {До включения режима разработчика остался # шаг.}
+      few     {До включения режима разработчика осталось # шага.}
+      many    {До включения режима разработчика осталось # шагов.}
+      other   {До включения режима разработчика осталось # шагов.}
     }</string>
-    <string name="show_dev_on_cm">Настройки для разработчиков включены!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Confirmation that developer settings are enabled -->
+    <string name="show_dev_on_cm">Вы включили режим разработчика!</string>
+    <!-- [CHAR LIMIT=NONE] Device Info screen. Show error toast if user already enabled developer settings -->
     <string name="show_dev_already_cm">Нет необходимости, вы уже включили параметры разработки.</string>
-    <string name="status_bar_double_tap_to_sleep_title">Коснитесь для сна</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Дважды коснитесь строки состояния или экрана блокировки, чтобы перевести устройство в спящий режим</string>
-    <string name="high_touch_polling_rate_title">Высокая частота опроса прикосновений</string>
-    <string name="high_touch_polling_rate_summary">Увеличить скорость опроса сенсорного экрана</string>
+
+    <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Двойной тап для сна</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Дважды коснитесь строки состояния или экрана блокировки, чтобы выключить дисплей</string>
+
+    <!-- High touch polling rate -->
+    <string name="high_touch_polling_rate_title">Высокая частота опроса сенсора</string>
+    <string name="high_touch_polling_rate_summary">Увеличить частоту опроса сенсорного экрана</string>
+
+    <!-- Heads-up -->
     <string name="heads_up_notifications_enabled_title">Всплывающие уведомления</string>
-    <string name="heads_up_notifications_enabled_summary">Показывать приоритетные уведомления небольшими всплывающими окнами</string>
-    <string name="high_touch_sensitivity_title">Режим перчаток</string>
-    <string name="high_touch_sensitivity_summary">Увеличить чувствительность экрана для возможности работы в перчатках</string>
+    <string name="heads_up_notifications_enabled_summary">Отображать приоритетные уведомления в небольшом плавающем окне</string>
+
+    <!-- High touch sensitivity -->
+    <string name="high_touch_sensitivity_title">Высокая чувствительность сенсора</string>
+    <string name="high_touch_sensitivity_summary">Увеличить чувствительность сенсорного экрана для работы в перчатках</string>
+
+    <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Использовать VPN для подключенных устройств</string>
-    <string name="tethering_allow_vpn_upstreams_summary">Когда это устройство использует VPN, все устройства, подключенные к точке доступа, будут использовать тот же VPN</string>
-    <string name="lock_settings_picker_pattern_size_message">Выберите размер граф. ключа</string>
-    <string name="lockpattern_settings_enable_error_path_title">Показывать неверный ввод</string>
-    <string name="lockpattern_settings_enable_dots_title">Показывать точки</string>
-    <string name="max_refresh_rate_title">Максимальная частота обновления</string>
-    <string name="min_refresh_rate_title">Минимальная частота обновления</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Найдите сканер отпечатков пальцев на вашем планшете.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Найдите сканер отпечатков пальцев на вашем устройстве.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Найдите сканер отпечатков пальцев на вашем телефоне.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Найдите сканер отпечатков пальцев на вашем планшете.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Найдите сканер отпечатков пальцев на вашем устройстве.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Найдите сканер отпечатков пальцев на вашем телефоне.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Найдите сканер отпечатков пальцев на вашем планшете.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Найдите сканер отпечатков пальцев на вашем устройстве.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Найдите сканер отпечатков пальцев на вашем телефоне.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Коснитесь сенсора на вашем планшете.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Коснитесь сенсора на вашем устройстве.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Коснитесь сенсора на вашем телефоне.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Коснитесь сенсора на вашем планшете.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Коснитесь сенсора на вашем устройстве.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Коснитесь сенсора на вашем телефоне.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Коснитесь сенсора на вашем планшете.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Коснитесь сенсора на вашем устройстве.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Коснитесь сенсора на вашем телефоне.</string>
-    <string name="security_settings_require_screen_on_to_auth_with_proximity_description">Коснитесь сенсора, чтобы разблокировать устройство, даже если экран выключен. Датчик приближения предотвращает случайную разблокировку.</string>
-    <string name="show_navbar_hint_title">Подсказки по навигации</string>
-    <string name="show_navbar_hint_summary">Показать подсказку по навигации в нижней части экрана</string>
-    <string name="auto_brightness_one_shot_title">Однократная автоматическая яркость</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Если это устройство использует VPN, все подключенные к точке доступа устройства будут использовать тот же VPN</string>
+
+    <!-- Lock screen pattern size -->
+    <string name="lock_pattern_size_3" translatable="false">3 \u00d7 3</string>
+    <string name="lock_pattern_size_4" translatable="false">4 \u00d7 4</string>
+    <string name="lock_pattern_size_5" translatable="false">5 \u00d7 5</string>
+    <string name="lock_pattern_size_6" translatable="false">6 \u00d7 6</string>
+    <string name="lock_settings_picker_pattern_size_message">Выберите размер графического ключа</string>
+
+    <!-- Whether a visible red line will be drawn after the user has drawn the unlock pattern incorrectly -->
+    <string name="lockpattern_settings_enable_error_path_title">Показывать ошибку ввода ключа</string>
+    <!-- Whether the dots will be drawn when using the lockscreen pattern -->
+    <string name="lockpattern_settings_enable_dots_title">Показывать точки ключа</string>
+
+    <!-- Message shown in fingerprint enrollment dialog to locate the sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Найдите сканер отпечатков пальцев на передней панели вашего планшета.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Найдите сканер отпечатков пальцев на передней панели вашего устройства.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Найдите сканер отпечатков пальцев на передней панели вашего телефона.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Найдите сканер отпечатков пальцев на задней панели вашего планшета.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Найдите сканер отпечатков пальцев на задней панели вашего устройства.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Найдите сканер отпечатков пальцев на задней панели вашего телефона.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Найдите сканер отпечатков пальцев на боковой панели вашего планшета.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Найдите сканер отпечатков пальцев на боковой панели вашего устройства.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Найдите сканер отпечатков пальцев на боковой панели вашего телефона.</string>
+
+    <!-- Message shown when user touches the icon on the screen, instead of the real fingerprint sensor -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Коснитесь датчика на передней панели вашего планшета.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Коснитесь датчика на передней панели вашего устройства.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Коснитесь датчика на передней панели вашего телефона.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Коснитесь датчика на задней панели вашего планшета.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Коснитесь датчика на задней панели вашего устройства.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Коснитесь датчика на задней панели вашего телефона.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Коснитесь датчика на боковой панели вашего планшета.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Коснитесь датчика на боковой панели вашего устройства.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Коснитесь датчика на боковой панели вашего телефона.</string>
+
+    <!-- Navigation bar hint -->
+    <string name="show_navbar_hint_title">Подсказка навигации</string>
+    <string name="show_navbar_hint_summary">Отображать панель подсказки навигации в нижней части экрана</string>
+
+    <!-- One shot automatic brightness -->
+    <string name="auto_brightness_one_shot_title">Однократная автояркость</string>
     <string name="auto_brightness_one_shot_summary">Регулировка яркости будет происходить только в момент включения экрана</string>
-    <string name="data_usage_app_restrict_all">Разрешить доступ к сети</string>
-    <string name="data_usage_app_restrict_all_summary">Отслеживание использование сети</string>
-    <string name="data_usage_app_restrict_mobile">Мобильные данные</string>
-    <string name="data_usage_app_restrict_mobile_summary">Включить использование мобильных данных</string>
+
+    <!-- Per-app data restrictions -->
+    <string name="data_usage_app_restrict_all">Доступ к сети</string>
+    <string name="data_usage_app_restrict_all_summary">Включить использование сети</string>
+    <string name="data_usage_app_restrict_mobile">Мобильный интернет</string>
+    <string name="data_usage_app_restrict_mobile_summary">Разрешить использование мобильного интернета</string>
     <string name="data_usage_app_restrict_vpn">Данные VPN</string>
-    <string name="data_usage_app_restrict_vpn_summary">Включить использование данных VPN</string>
-    <string name="data_usage_app_restrict_wifi">Данные Wi\u2011Fi</string>
-    <string name="data_usage_app_restrict_wifi_summary">Включить использование данных Wi\u2011Fi</string>
-    <string name="unlock_scramble_pin_layout_title">Перемешивать кнопки</string>
-    <string name="unlock_scramble_pin_layout_summary">Переставлять кнопки ввода PIN-кода в случайном порядке</string>
-    <string name="proximity_wake_title">Предотвращать случайное включение</string>
-    <string name="proximity_wake_summary">Проверка датчика приближения перед включением экрана</string>
-    <string name="touchscreen_gesture_settings_title">Жесты сенсорного экрана</string>
-    <string name="touchscreen_gesture_settings_summary">Настройка жестов сенсорного экрана для выполнения действий</string>
-    <string name="touchscreen_hovering_title">Наведение пальца</string>
-    <string name="touchscreen_hovering_summary">Распознавать приближение пальца к экрану для событий наведения курсора в браузере или других приложениях</string>
-    <string name="wake_when_plugged_or_unplugged_title">Включение при зарядке</string>
+    <string name="data_usage_app_restrict_vpn_summary">Разрешить использование VPN-данных</string>
+    <string name="data_usage_app_restrict_wifi">Wi\u2011Fi</string>
+    <string name="data_usage_app_restrict_wifi_summary">Разрешить использование Wi\u2011Fi</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Случайное расположение</string>
+    <string name="unlock_scramble_pin_layout_summary">Менять местами цифры PIN-кода при разблокировке устройства</string>
+
+    <!-- Proximity wake -->
+    <string name="proximity_wake_title">Предотвращение случайного включения</string>
+    <string name="proximity_wake_summary">Проверять датчик приближения перед включением экрана</string>
+
+    <!-- Touchscreen hovering -->
+    <string name="touchscreen_hovering_title">Управление на весу (hovering)</string>
+    <string name="touchscreen_hovering_summary">Позволяет водить пальцем над экраном, как мышкой в веб-браузерах, удаленных рабочих столах и т.д.</string>
+
+    <!-- Wake on plug -->
+    <string name="wake_when_plugged_or_unplugged_title">Пробуждение при подключении</string>
     <string name="wake_when_plugged_or_unplugged_summary">Включать экран при подключении или отключении источника питания</string>
-    <string name="storage_warning_internal">Предупреждение: эта опция может работать неправильно или привести к потере данных, поэтому не рекомендуется!</string>
-    <string name="assisted_gps">Использовать A-GPS</string>
-    <string name="assisted_gps_summary">Загружать вспомогательные данные спутников из интернета. Они помогут значительно ускорить подключение к GPS. Для экстренных вызовов использование вспомогательных данных GPS разрешено всегда.</string>
+
+    <!-- Warning message for the sd card setup -->
+    <string name="storage_warning_internal">Предупреждение: эта функция может работать некорректно или привести к потере данных, поэтому она не рекомендуется!</string>
+
+    <!-- Location settings screen, setting check box label if Assisted GPS should be enabled -->
+    <string name="assisted_gps">Использовать вспомогательный GPS (A-GPS)</string>
+    <!-- Location settings screen, setting summary for Assisted GPS switch -->
+    <string name="assisted_gps_summary">Загрузка данных спутниковой помощи из интернета, что может значительно улучшить скорость холодного старта GPS. Для экстренных вызовов вспомогательный GPS разрешен всегда.</string>
+
+    <!-- Battery Info: Technology -->
     <string name="battery_technology">Технология</string>
+    <string name="battery_technology_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+
+    <!-- Battery Info: Health -->
     <string name="battery_health">Состояние</string>
     <string name="battery_health_good">Хорошее</string>
     <string name="battery_health_overheat">Перегрев</string>
-    <string name="battery_health_dead">Плохое</string>
+    <string name="battery_health_dead">Изношен</string>
     <string name="battery_health_over_voltage">Перенапряжение</string>
-    <string name="battery_health_unspecified_failure">Неопределенная ошибка</string>
-    <string name="battery_health_cold">Холодная</string>
+    <string name="battery_health_unspecified_failure">Неизвестный сбой</string>
+    <string name="battery_health_cold">Холодный</string>
     <string name="battery_health_unknown">Неизвестно</string>
+
+    <!-- Battery Info: Temperature -->
     <string name="battery_temperature">Температура</string>
+    <string name="battery_temperature_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+
+    <!-- Battery Info: Voltage -->
     <string name="battery_voltage">Напряжение</string>
-    <string name="battery_charge_counter_summary">%1$d mAh</string>
-    <string name="battery_design_capacity">Расчетная емкость</string>
-    <string name="battery_design_capacity_summary">%1$d mAh</string>
+    <string name="battery_voltage_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+
+    <!-- Battery Info: Charge Counter -->
+    <string name="battery_charge_counter_summary">%1$d мАч</string>
+
+    <!-- Battery Info: Design Capacity -->
+    <string name="battery_design_capacity">Проектная емкость</string>
+    <string name="battery_design_capacity_summary">%1$d мАч</string>
+    <string name="battery_design_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+
+    <!-- Battery Info: Maximum Capacity -->
     <string name="battery_maximum_capacity">Максимальная емкость</string>
-    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="battery_maximum_capacity_summary">%1$d мАч (%2$d%%)</string>
+    <string name="battery_maximum_capacity_not_available" translatable="false">@string/battery_cycle_count_not_available</string>
+
+    <string name="gms_enabled_title">Сервисы Google</string>
+    <string name="wellbeing_title">Цифровое благополучие</string>
 </resources>
