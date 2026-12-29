@@ -447,4 +447,10 @@
     <!-- Backup -->
     <string name="local_app_backup_restore_title">Local app backup and restore</string>
     <string name="local_app_backup_restore_summary">Save APKs and app data as normal tar archives in internal storage</string>
+
+    <!-- Notification sound for a whole app -->
+    <string name="app_notification_sound_title">Notification sound</string>
+    <string name="app_notification_sound_app_default">App default</string>
+    <string name="app_notification_sound_system">Choose a system sound</string>
+    <string name="app_notification_sound_file">Choose an audio file</string>
 </resources>
