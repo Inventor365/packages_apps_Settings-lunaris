@@ -232,6 +232,7 @@ import com.android.settings.wifi.tether.WifiTetherSettings;
 import org.derpfest.settings.display.refreshrate.ScreenRefreshRateFragment;
 
 import org.lunaris.settings.LunarisSettings;
+import org.lunaris.settings.fragments.miscellaneous.MotionCuesSettings;
 import org.lunaris.settings.fragments.themes.SmartPixels;
 import org.lunaris.settings.fragments.miscellaneous.QuickSwitch;
 
@@ -453,6 +454,7 @@ public class SettingsGateway {
             RunningServices.class.getName(),
             SmartPixels.class.getName(),
             QuickSwitch.class.getName(),
+            MotionCuesSettings.class.getName(),
             PrivateDnsSettings.class.getName(),
             SleepMode.class.getName(),
             ScreenRefreshRateFragment.class.getName(),
@@ -508,6 +510,7 @@ public class SettingsGateway {
             Settings.DevRunningServicesActivity.class.getName(),
             Settings.SmartPixelsActivity.class.getName(),
             Settings.QuickSwitchActivity.class.getName(),
+            Settings.MotionCuesActivity.class.getName(),
             Settings.PrivateDnsSettingsActivity.class.getName(),
             Settings.SleepModeActivity.class.getName(),
             Settings.ScreenRefreshRateActivity.class.getName(),
