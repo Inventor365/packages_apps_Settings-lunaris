@@ -55,6 +55,7 @@ import com.android.settings.spa.network.NetworkAndInternetPageProvider
 import com.android.settings.spa.network.NetworkCellularGroupProvider
 import com.android.settings.spa.network.SimOnboardingPageProvider
 import com.android.settings.spa.notification.AppListNotificationsPageProvider
+import com.android.settings.spa.notification.AppNotificationSoundsPageProvider
 import com.android.settings.spa.notification.NotificationMainPageProvider
 import com.android.settings.spa.system.AppLanguagesPageProvider
 import com.android.settings.spa.system.LanguageAndInputPageProvider
@@ -113,6 +114,7 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
             AppListNotificationsPageProvider.AllApps,
             AppListNotificationsPageProvider.ExcludeClassification,
             AppListNotificationsPageProvider.ExcludeSummarization,
+            AppNotificationSoundsPageProvider,
             SystemMainPageProvider,
             LanguageAndInputPageProvider,
             AppLanguagesPageProvider,

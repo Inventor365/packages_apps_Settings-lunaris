@@ -181,6 +181,14 @@
             android:ringtoneType="notification"
             android:order="-70"/>
 
+        <!-- Notification sound per app -->
+        <Preference
+            android:key="app_notification_sounds"
+            android:title="@string/app_notification_sounds_title"
+            android:summary="@string/app_notification_sounds_summary"
+            android:order="-65"
+            settings:controller="com.android.settings.notification.AppNotificationSoundsPreferenceController"/>
+
         <!-- Default alarm ringtone -->
         <com.android.settings.DefaultRingtonePreference
             android:key="alarm_ringtone"

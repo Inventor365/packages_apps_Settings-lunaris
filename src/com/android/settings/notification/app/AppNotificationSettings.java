@@ -19,9 +19,7 @@ package com.android.settings.notification.app;
 import android.app.Flags;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
-import android.content.Intent;
 import android.os.Bundle;
-import android.preference.PreferenceManager;
 import android.provider.Settings;
 import android.service.notification.Adjustment;
 import android.text.TextUtils;
@@ -90,16 +88,6 @@ public class AppNotificationSettings extends NotificationSettings {
     }
 
     @Override
-    public void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        for (NotificationPreferenceController controller : mControllers) {
-            if (controller instanceof PreferenceManager.OnActivityResultListener listener) {
-                listener.onActivityResult(requestCode, resultCode, data);
-            }
-        }
-    }
-
-    @Override
     protected String getLogTag() {
         return TAG;
     }
@@ -116,7 +104,7 @@ public class AppNotificationSettings extends NotificationSettings {
         mControllers.add(new BlockPreferenceController(context, mDependentFieldListener, mBackend));
         mControllers.add(new FullScreenIntentPermissionPreferenceController(context, mBackend));
         mControllers.add(new BadgePreferenceController(context, mBackend));
-        mControllers.add(new AppSoundPreferenceController(context, this, mBackend));
+        mControllers.add(new AppSoundPreferenceController(context, mBackend));
         mControllers.add(new AllowSoundPreferenceController(
                 context, mDependentFieldListener, mBackend));
         mControllers.add(new ImportancePreferenceController(

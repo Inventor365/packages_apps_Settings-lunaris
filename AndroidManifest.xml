@@ -6344,6 +6344,11 @@
                 android:value="true" />
         </activity>
 
+        <activity android:name=".notification.app.AppSoundPickerActivity"
+            android:theme="@*android:style/Theme.DeviceDefault.Dialog.Alert.DayNight"
+            android:excludeFromRecents="true"
+            android:exported="false" />
+
         <activity android:name=".Settings$MotionCuesActivity"
             android:label="@string/motion_cues_title"
             android:taskAffinity="com.android.settings"

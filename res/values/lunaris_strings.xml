@@ -450,6 +450,8 @@
 
     <!-- Notification sound for a whole app -->
     <string name="app_notification_sound_title">Notification sound</string>
+    <string name="app_notification_sounds_title">App notification sounds</string>
+    <string name="app_notification_sounds_summary">Choose a sound or an audio file for each app</string>
     <string name="app_notification_sound_app_default">App default</string>
     <string name="app_notification_sound_system">Choose a system sound</string>
     <string name="app_notification_sound_file">Choose an audio file</string>
